@@ -1,0 +1,9 @@
+for running the code in (smoothing.ipynb), please install below stuff:
+
+python==3.6.12
+open3d==0.12.0
+trimesh==3.9.1
+numpy==1.19.2
+matplotlib==3.3.2
+argparse==1.4.0
+scipy==1.5.4
